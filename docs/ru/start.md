@@ -1,5 +1,7 @@
 # Получить первое событие
 
+[Содержание](../../README.ru.md) · [English](../en/start.md)
+
 Добавьте в `build.gradle.kts` проекта на Java 21. Для чтения GitHub Packages задайте в окружении `GITHUB_ACTOR` (логин GitHub) и `GITHUB_TOKEN` (токен с правом `read:packages` и доступом к пакету)
 
 ```kotlin
@@ -32,6 +34,8 @@ dependencies { implementation("pluginsdk:plugin-sdk:1.1.0") }
   "initialContext": null
 }
 ```
+
+Пример обработки запроса есть в [коде attendance](https://github.com/dwspurpleteam/plugins/blob/main/plugin-attendance/backend/src/main/java/ru/itmo/plugins/attendance/web/ControlController.java)
 
 Ограничьте доступ к обработчику доверенным источником. Сверьте схему, ID и версию плагина. Храните секрет только на сервере. Исключите тело запроса из журналов. Если нужны участники, которые уже в звонке, добавьте `"initial-state": ["participants"]` в `backend` манифеста. Учитывайте, что `initialContext` может отсутствовать или содержать неполные данные
 
@@ -75,6 +79,6 @@ final class JoinLog implements AutoCloseable {
 
 При остановке на тот же адрес приходит `operation: "deactivate"` с полями `schemaVersion`, `activationId`, `callId`, `pluginId`, `requestedBy` и `activationSecret`. Сверьте идентификаторы и секрет, вызовите `close()`, удалите экземпляр и верните 2xx. Обработайте повторную остановку без ошибки
 
-[Обработчик attendance](https://github.com/dwspurpleteam/plugins/blob/main/plugin-attendance/backend/src/main/java/ru/itmo/plugins/attendance/web/ControlController.java) · [Регистрация](register.md)
+---
 
-[Содержание](../../README.ru.md)
+**Быстрый старт** · [Регистрация](register.md) · [Справочник](reference.md)

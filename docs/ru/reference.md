@@ -1,5 +1,7 @@
 # События, медиа и команды
 
+[Содержание](../../README.ru.md) · [English](../en/reference.md)
+
 Права задает раздел `backend` [манифеста](register.md). Фильтр SDK сужает набор данных. Для новых прав опубликуйте новую версию и подключите ее в звонке
 
 ## События
@@ -41,4 +43,6 @@ client.updateParticipantPermissions(callId, activationId, identity,
 
 При `UNAVAILABLE` клиент вызывает `onDisconnected` и повторяет подключение. Следите за `onConnected`, `onFailed` и `subscription.completion()`. Завершение возвращает `CLOSED` или `REMOTE_COMPLETED`, при ошибке результат завершается с исключением. Вызов `client.close()` закрывает все подписки клиента
 
-[Содержание](../../README.ru.md)
+---
+
+[Быстрый старт](start.md) · [Регистрация](register.md) · **Справочник**

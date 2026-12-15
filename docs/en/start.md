@@ -1,5 +1,7 @@
 # Receive your first event
 
+[Contents](../../README.en.md) · [Русский](../ru/start.md)
+
 Add this to your Java 21 project's `build.gradle.kts`. Set `GITHUB_ACTOR` to your GitHub login and `GITHUB_TOKEN` to a token with `read:packages` and access to the package
 
 ```kotlin
@@ -32,6 +34,8 @@ Implement a health endpoint and a `POST /control` handler on your server. Once t
   "initialContext": null
 }
 ```
+
+See how [attendance handles the request](https://github.com/dwspurpleteam/plugins/blob/main/plugin-attendance/backend/src/main/java/ru/itmo/plugins/attendance/web/ControlController.java)
 
 Restrict the handler to a trusted sender. Check the schema, plugin ID and version. Keep the secret on the server and exclude request bodies from logs. To request participants already in the call, add `"initial-state": ["participants"]` to the manifest's `backend`. Handle a missing or partial `initialContext`
 
@@ -75,6 +79,6 @@ Keep one instance per `callId` and `activationId` pair. Acknowledge identical re
 
 The same endpoint receives `operation: "deactivate"` with `schemaVersion`, `activationId`, `callId`, `pluginId`, `requestedBy` and `activationSecret`. Verify the IDs and secret, call `close()`, remove the instance and return 2xx. Accept duplicate stops safely
 
-[Attendance handler](https://github.com/dwspurpleteam/plugins/blob/main/plugin-attendance/backend/src/main/java/ru/itmo/plugins/attendance/web/ControlController.java) · [Register your plugin](register.md)
+---
 
-[Contents](../../README.en.md)
+**Quick start** · [Registration](register.md) · [Reference](reference.md)

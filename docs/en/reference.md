@@ -1,5 +1,7 @@
 # Events, media and commands
 
+[Contents](../../README.en.md) · [Русский](../ru/reference.md)
+
 The [manifest](register.md) grants permissions under `backend`. SDK filters narrow the selection. Publish and activate a new version to change permissions
 
 ## Events
@@ -41,4 +43,6 @@ Inspect `ActionException.code()` on command failure. If access is denied, check 
 
 On `UNAVAILABLE` the client calls `onDisconnected` and retries. Monitor `onConnected`, `onFailed` and `subscription.completion()`. Completion yields `CLOSED` or `REMOTE_COMPLETED`, or fails with an exception. Calling `client.close()` closes all its subscriptions
 
-[Contents](../../README.en.md)
+---
+
+[Quick start](start.md) · [Registration](register.md) · **Reference**
