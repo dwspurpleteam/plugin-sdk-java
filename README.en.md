@@ -4,9 +4,9 @@
 
 Start with the activation handler. Publish the plugin and invite a participant to the call to see your first event
 
-1. [Install the SDK and receive an event](docs/en/start.md)
-2. [Register the plugin and launch it in Meet](docs/en/register.md)
-3. [Configure filters, media and commands. Diagnose errors](docs/en/reference.md)
+* [Install the SDK and receive an event](docs/en/start.md)
+* [Register the plugin and launch it in Meet](docs/en/register.md)
+* [Configure filters, media and commands. Diagnose errors](docs/en/reference.md)
 
 ## Examples and source
 
